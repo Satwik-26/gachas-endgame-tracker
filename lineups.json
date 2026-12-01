@@ -506,9 +506,9 @@
       "updatedAt": "2026-11-26"
     },
     "it": {
-      "periodStart": "2026-11-01T04:00",
-      "periodEnd": "2026-12-01T04:00",
-      "title": "Season 29",
+      "periodStart": "2026-12-01T04:00",
+      "periodEnd": "2027-01-01T04:00",
+      "title": "Season 30",
       "typesLabel": "Advantage",
       "effects": [
         {
@@ -522,11 +522,11 @@
           "style": "elements",
           "options": [
             {
-              "name": "Hydro",
+              "name": "Pyro",
               "desc": ""
             },
             {
-              "name": "Electro",
+              "name": "Hydro",
               "desc": ""
             },
             {
@@ -540,27 +540,27 @@
           "style": "chips",
           "options": [
             {
-              "name": "Yelan",
+              "name": "Arlecchino",
               "desc": ""
             },
             {
-              "name": "Aino",
+              "name": "Bennett",
               "desc": ""
             },
             {
-              "name": "Flins",
+              "name": "Furina",
               "desc": ""
             },
             {
-              "name": "Fischl",
+              "name": "Xingqiu",
               "desc": ""
             },
             {
-              "name": "Zhongli",
+              "name": "Navia",
               "desc": ""
             },
             {
-              "name": "Kachina",
+              "name": "Illuga",
               "desc": ""
             }
           ]
@@ -570,19 +570,19 @@
           "style": "chips",
           "options": [
             {
-              "name": "Qiqi",
+              "name": "Chasca",
               "desc": ""
             },
             {
-              "name": "Odette",
+              "name": "Varesa",
               "desc": ""
             },
             {
-              "name": "Vesna",
+              "name": "Kinich",
               "desc": ""
             },
             {
-              "name": "Jahoda",
+              "name": "Iansan",
               "desc": ""
             }
           ]
@@ -597,50 +597,51 @@
           "parts": [
             {
               "label": "Act 3",
-              "boss": "Jadeplume Terrorshroom",
-              "types": [
-                "Electro"
-              ],
+              "boss": "Experimental Field Generator",
+              "types": [],
               "level": 90,
-              "note": "Electro characters have an advantage",
-              "image": "https://static.wikia.nocookie.net/gensin-impact/images/e/e8/Jadeplume_Terrorshroom_Icon.png/revision/latest/scale-to-width-down/240?cb=20220824024707"
+              "note": "Pneuma-aligned attacks have an advantage",
+              "image": "https://static.wikia.nocookie.net/gensin-impact/images/a/a9/Prototype_Cal._Breguet_Icon.png/revision/latest/scale-to-width-down/240?cb=20230927021140"
             },
             {
               "label": "Act 6",
-              "boss": "Lord of the Hidden Depths: Whisperer of Nightmares",
-              "types": [],
+              "boss": "Veteran Arithmetic Enhancer Mek",
+              "types": [
+                "Geo"
+              ],
               "level": 92,
-              "note": "Lunar reactions have an advantage",
-              "image": "https://static.wikia.nocookie.net/gensin-impact/images/5/5a/Lord_of_the_Hidden_Depths_Whisperer_of_Nightmares_Icon.png/revision/latest/scale-to-width-down/240?cb=20260114092748"
+              "note": "Geo characters have an advantage\nPlunging Attacks have an advantage",
+              "image": "https://static.wikia.nocookie.net/gensin-impact/images/a/a5/Arithmetic_Enhancer_Mek_Icon.png/revision/latest/scale-to-width-down/240?cb=20230816022723"
             },
             {
               "label": "Act 8",
-              "boss": "Battle-Hardened Samachurl",
+              "boss": "Radiant Moongecko",
               "types": [
-                "Hydro",
                 "Geo"
               ],
               "level": 95,
-              "note": "Hydro characters have an advantage\nGeo characters have an advantage",
-              "image": "https://static.wikia.nocookie.net/gensin-impact/images/2/21/Churldric_Icon.png/revision/latest/scale-to-width-down/240?cb=20260507130634"
+              "note": "Geo characters have an advantage\nCharacters who heal have an advantage",
+              "image": "https://static.wikia.nocookie.net/gensin-impact/images/2/20/Radiant_Moongecko_Icon.png/revision/latest/scale-to-width-down/240?cb=20260225052747"
             },
             {
               "label": "Act 10",
-              "boss": "Radiant Moonfly",
-              "types": [],
+              "boss": "Gluttonous Yumkasaur Mountain King",
+              "types": [
+                "Pyro"
+              ],
               "level": 100,
-              "note": "Characters who heal have an advantage",
-              "image": "https://static.wikia.nocookie.net/gensin-impact/images/f/f3/Radiant_Moonfly_Icon.png/revision/latest/scale-to-width-down/240?cb=20250910024517"
+              "note": "Pyro characters have an advantage",
+              "image": "https://static.wikia.nocookie.net/gensin-impact/images/c/c2/Kongamato_Icon.png/revision/latest/scale-to-width-down/240?cb=20240828020122"
             }
           ]
         }
       ],
       "source": {
         "name": "Genshin Impact Wiki",
-        "page": "Imaginarium Theater/Seasons/2026-11-01",
-        "url": "https://genshin-impact.fandom.com/wiki/Imaginarium_Theater/Seasons/2026-11-01"
+        "page": "Imaginarium Theater/Seasons/2026-12-01",
+        "url": "https://genshin-impact.fandom.com/wiki/Imaginarium_Theater/Seasons/2026-12-01"
       },
-      "updatedAt": "2026-11-04"
+      "updatedAt": "2026-12-01"
     },
     "so": {
       "periodStart": "2026-11-11T10:00",
