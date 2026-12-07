@@ -36,6 +36,7 @@ const GAMES = { genshin, hsr, zzz, wuwa }
 const MODES = Object.fromEntries(Object.values(GAMES).flatMap(g => Object.entries(g.modes).map(([id, reader]) => [id, { game: g, reader }])))
 
 const schedule = JSON.parse(await readFile(SCHEDULE_FILE, 'utf8'))
+const scheduleBefore = JSON.stringify(schedule)
 let data = { modes: {} }
 try { data = JSON.parse(await readFile(FILE, 'utf8')) } catch {}
 data.modes ||= {}
@@ -45,6 +46,7 @@ const today = new Date().toISOString().slice(0, 10)
 
 // ---------- Main ----------
 const saved = [], review = [], skipped = [], failed = [], moved = []
+let datesChecked = 0, datesOff = 0
 let attempted = 0
 const bossList = d => d.parts.map(p => p.boss || '?').join(', ')
 // Flag each problem once: remember what was already reported for this period
@@ -116,6 +118,7 @@ for (const [id, { game, reader }] of Object.entries(MODES)) {
   for (const d of lineup.difficulties.filter(d => !d.confirmed)) {
     flagOnce(entry, existing, samePeriod, `**${mode.name}** — ${d.name}: the wiki's data is incomplete so far (${bossList(d)}). It is shown as unconfirmed and will update when the wiki does.`)
   }
+  if (period.end && !reader.endsEarly) datesChecked++
   if (period.end && !reader.endsEarly && !nearTime(period.end, periodEnd)) {
     const newEnd = shiftedReset(mode, periodEnd, period.end)
     const problem = `**${mode.name}**: the wiki says this period ends ${period.end}, but ${SCHEDULE_FILE} expects ${periodEnd}. ` + (newEnd
@@ -127,7 +130,7 @@ for (const [id, { game, reader }] of Object.entries(MODES)) {
       mode.overrides = [...(mode.overrides || []), { date: newEnd, reason: `This period lasts ${Math.round((toMs(newEnd) - prev) / (7 * DAY))} weeks instead of the usual ${mode.days / 7} (${source}).` }]
       entry.periodEnd = newEnd
       moved.push(`**${mode.name}**: next reset moved from ${periodEnd} to ${newEnd}, as [${period.page}](${pageUrl}) has said for two runs. Cycle stays ${mode.days} days.`)
-    } else flagOnce(entry, existing, samePeriod, problem)
+    } else { datesOff++; flagOnce(entry, existing, samePeriod, problem) }
   }
   if (!entry.flagged) delete entry.flagged
 
@@ -140,7 +143,9 @@ for (const [id, { game, reader }] of Object.entries(MODES)) {
 }
 
 if (JSON.stringify(data) !== before) await writeFile(FILE, JSON.stringify(data, null, 2) + '\n')
-if (moved.length) await writeFile(SCHEDULE_FILE, JSON.stringify(schedule, null, 2) + '\n')
+// The site's "last verified" date moves when every reset date the wiki gave was read and matches the schedule
+if (datesChecked && !datesOff && !failed.length) schedule.lastVerified = today
+if (JSON.stringify(schedule) !== scheduleBefore) await writeFile(SCHEDULE_FILE, JSON.stringify(schedule, null, 2) + '\n')
 
 // ---------- Summary ----------
 const lines = [`Lineup update on ${today} (from the wiki).`, '']
