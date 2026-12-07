@@ -87,7 +87,8 @@ async function withRetry(call) {
     } catch (e) {
       if (isDailyLimit(e) || !isTemporary(e) || attempt >= RETRY_DELAYS_MS.length) throw e
       const wait = Math.max(RETRY_DELAYS_MS[attempt], suggestedWait(e))
-      console.warn(`${e.message.split('\n')[0].slice(0, 120)} — retrying in ${wait / 1000}s`)
+      // Google's error body is multi-line JSON; flatten it so the log shows which quota was hit
+      console.warn(`${e.message.replace(/\s+/g, ' ').slice(0, 600)} — retrying in ${wait / 1000}s`)
       await sleep(wait)
     }
   }
