@@ -860,8 +860,8 @@
       "updatedAt": "2026-11-28"
     },
     "toa": {
-      "periodStart": "2026-11-09T04:00",
-      "periodEnd": "2026-12-07T04:00",
+      "periodStart": "2026-12-07T04:00",
+      "periodEnd": "2027-01-04T04:00",
       "title": "Hazard Zone",
       "typesLabel": "Recommended",
       "effects": [],
@@ -875,56 +875,56 @@
           "parts": [
             {
               "label": "Floor 1",
-              "boss": "Crownless",
+              "boss": "Fleurdelys",
               "types": [
                 "Electro",
-                "Glacio"
+                "Havoc"
               ],
               "level": 100,
-              "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_999_UI.webp",
+              "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34012_UI.webp",
               "traits": [
                 {
                   "name": "",
-                  "desc": "Enemy Electro RES and Glacio RES are decreased by 10%, and their Fusion RES and Havoc RES are increased by 10%."
+                  "desc": "Enemy Electro RES and Havoc RES are decreased by 10%, and their Glacio RES and Aero RES are increased by 10%."
                 },
                 {
                   "name": "",
-                  "desc": "Crit. DMG is increased by 25%. Resonators gain 30% Glacio DMG Bonus."
+                  "desc": "Crit. DMG is increased by 25%. When a Resonator triggers Unison Response, they deal 30% more Electro DMG for 20s."
                 }
               ],
               "traitsLabel": "Floor effects"
             },
             {
               "label": "Floor 2",
-              "boss": "Inferno Rider",
+              "boss": "Sentry Construct",
               "types": [
                 "Electro",
-                "Glacio"
+                "Havoc"
               ],
               "level": 100,
-              "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_325_UI.webp",
+              "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_33012_UI.webp",
               "traits": [
                 {
                   "name": "",
-                  "desc": "Enemy Electro RES and Glacio RES are decreased by 10%, and their Fusion RES and Havoc RES are increased by 10%."
+                  "desc": "Enemy Electro RES and Havoc RES are decreased by 10%, and their Glacio RES and Aero RES are increased by 10%."
                 },
                 {
                   "name": "",
-                  "desc": "Crit. DMG is increased by 25%. Resonators gain 30% Glacio DMG Bonus."
+                  "desc": "Crit. DMG is increased by 25%. When a Resonator triggers Unison Response, they deal 30% more Electro DMG for 20s."
                 }
               ],
               "traitsLabel": "Floor effects",
               "others": [
-                "Viridblaze Saurian",
-                "Ironhoof"
+                "Autopuppet Scout",
+                "Glommoth"
               ]
             },
             {
               "label": "Floor 3",
-              "boss": "Sigillum",
+              "boss": "Lampylumen Myriad",
               "types": [],
               "level": 100,
-              "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_34025_UI.webp",
+              "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_994_UI.webp",
               "traits": [
                 {
                   "name": "",
@@ -932,24 +932,24 @@
                 },
                 {
                   "name": "",
-                  "desc": "Enemies' All-Attribute RES is increased by 15%. This effect does not affect the Electro DMG and Echo Skill DMG they take."
+                  "desc": "Enemies' All-Attribute RES is increased by 15%. This effect is removed when the enemies are affected by Negative Statuses or Tunability - Shifting."
                 },
                 {
                   "name": "",
-                  "desc": "Casting Intro Skill increases the total DMG dealt by all Resonators in the team by 15% for 20s. When a Resonator inflicts Electro Flare, they deal 55% more total DMG for 20s. When a Resonator triggers Unison Response, they deal 50% more total Electro DMG for 20s. Resonators deal 50% more total Echo Skill DMG."
+                  "desc": "Enemies take 20% more total DMG. Resonators deal 100% more total Tune Rupture DMG. When a Resonator casts Intro Skill, they deal 50% more total Basic Attack DMG for 20s. After a Resonator inflicts Havoc Bane, they deal 45% more total DMG for 30s."
                 }
               ],
               "traitsLabel": "Floor effects",
               "others": [
-                "Exile Technician",
-                "Zig Zag",
-                "Capitaneus",
-                "Diurnus Knight"
+                "Glacio Dreadmane",
+                "Frostscourge Stalker",
+                "Abyssal Gladius",
+                "Forbidden Bastion"
               ]
             },
             {
               "label": "Floor 4",
-              "boss": "Fallacy of No Return + Mourning Aix",
+              "boss": "Fallacy of No Return + Sigillum",
               "types": [],
               "level": 100,
               "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_350_UI.webp",
@@ -960,11 +960,11 @@
                 },
                 {
                   "name": "",
-                  "desc": "Enemies' All-Attribute RES is increased by 15%. This effect does not affect the Electro DMG and Echo Skill DMG they take."
+                  "desc": "Enemies' All-Attribute RES is increased by 15%. This effect is removed when the enemies are affected by Negative Statuses or Tunability - Shifting."
                 },
                 {
                   "name": "",
-                  "desc": "Casting Intro Skill increases the total DMG dealt by all Resonators in the team by 15% for 20s. When a Resonator inflicts Electro Flare, they deal 55% more total DMG for 20s. When a Resonator triggers Unison Response, they deal 50% more total Electro DMG for 20s. Resonators deal 50% more total Echo Skill DMG."
+                  "desc": "Enemies take 20% more total DMG. Resonators deal 100% more total Tune Rupture DMG. When a Resonator casts Intro Skill, they deal 50% more total Basic Attack DMG for 20s. After a Resonator inflicts Havoc Bane, they deal 45% more total DMG for 30s."
                 }
               ],
               "traitsLabel": "Floor effects"
@@ -979,95 +979,95 @@
           "parts": [
             {
               "label": "Floor 1",
-              "boss": "Hocus Pocus",
+              "boss": "Electro Predator",
               "types": [
-                "Fusion"
+                "Aero"
               ],
               "level": 70,
-              "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_31045_UI.webp",
+              "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_035_UI.webp",
               "traits": [
                 {
                   "name": "",
-                  "desc": "Enemy Fusion RES decreases by 10%"
+                  "desc": "Enemy Aero RES decreases by 10%"
                 },
                 {
                   "name": "",
-                  "desc": "When Resonators cast Intro Skill, their Crit. DMG is increased by 20%, and they gain 40% Basic Attack DMG for 18s. Retriggering the effect resets its duration."
+                  "desc": "Resonators ignore 25% of the enemy's DEF when dealing damage. When enemies are affected by Negative Statuses, their DMG taken is Amplified by 20%."
                 }
               ],
               "traitsLabel": "Floor effects",
               "others": [
-                "Fae Ignis"
+                "Electro Drake"
               ]
             },
             {
               "label": "Floor 2",
-              "boss": "Chasm Guardian",
+              "boss": "Violet-Feathered Heron",
               "types": [
-                "Fusion"
+                "Aero"
               ],
               "level": 75,
-              "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_215_UI.webp",
+              "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_125_UI.webp",
               "traits": [
                 {
                   "name": "",
-                  "desc": "Enemy Fusion RES decreases by 10%"
+                  "desc": "Enemy Aero RES decreases by 10%"
                 },
                 {
                   "name": "",
-                  "desc": "When Resonators cast Intro Skill, their Crit. DMG is increased by 20%, and they gain 40% Basic Attack DMG for 18s. Retriggering the effect resets its duration."
+                  "desc": "Resonators ignore 25% of the enemy's DEF when dealing damage. When enemies are affected by Negative Statuses, their DMG taken is Amplified by 20%."
                 }
               ],
               "traitsLabel": "Floor effects",
               "others": [
-                "Havoc Warrior"
+                "Voltscourge Stalker"
               ]
             },
             {
               "label": "Floor 3",
-              "boss": "Havoc Dreadmane",
+              "boss": "Flautist",
               "types": [
-                "Fusion"
+                "Aero"
               ],
               "level": 80,
-              "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_984_UI.webp",
+              "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_195_UI.webp",
               "traits": [
                 {
                   "name": "",
-                  "desc": "Enemy Fusion RES decreases by 10%"
+                  "desc": "Enemy Aero RES decreases by 10%"
                 },
                 {
                   "name": "",
-                  "desc": "When Resonators cast Intro Skill, their Crit. DMG is increased by 20%, and they gain 40% Basic Attack DMG for 18s. Retriggering the effect resets its duration."
+                  "desc": "Resonators ignore 25% of the enemy's DEF when dealing damage. When enemies are affected by Negative Statuses, their DMG taken is Amplified by 20%."
                 }
               ],
               "traitsLabel": "Floor effects",
               "others": [
-                "Nocturnus Knight",
-                "Exile Leader"
+                "Stonewall Bracer",
+                "Vitreum Dancer"
               ]
             },
             {
               "label": "Floor 4",
-              "boss": "Impermanence Heron",
+              "boss": "Mech Abomination",
               "types": [
-                "Fusion"
+                "Aero"
               ],
               "level": 90,
-              "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_995_UI.webp",
+              "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_993_UI.webp",
               "traits": [
                 {
                   "name": "",
-                  "desc": "Enemy Fusion RES decreases by 10%"
+                  "desc": "Enemy Aero RES decreases by 10%"
                 },
                 {
                   "name": "",
-                  "desc": "When Resonators cast Intro Skill, their Crit. DMG is increased by 20%, and they gain 40% Basic Attack DMG for 18s. Retriggering the effect resets its duration."
+                  "desc": "Resonators ignore 25% of the enemy's DEF when dealing damage. When enemies are affected by Negative Statuses, their DMG taken is Amplified by 20%."
                 }
               ],
               "traitsLabel": "Floor effects",
               "others": [
-                "Fractsidus Milliner"
+                "Questless Knight"
               ]
             }
           ]
@@ -1082,18 +1082,18 @@
               "label": "Floor 1",
               "boss": "Cuddle Wuddle",
               "types": [
-                "Spectro"
+                "Glacio"
               ],
               "level": 70,
               "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32030_UI.webp",
               "traits": [
                 {
                   "name": "",
-                  "desc": "Enemy Spectro RES decreases by 10%"
+                  "desc": "Enemy Glacio RES decreases by 10%"
                 },
                 {
                   "name": "",
-                  "desc": "Resonators ignore 25% of the enemy's DEF when dealing damage. When enemies are affected by Negative Statuses, their DMG taken is Amplified by 20%."
+                  "desc": "Casting Intro Skill increases ATK by 20% for 15s. Casting Resonance Skill grants 30% Resonance Liberation DMG Bonus for 5s. Retriggering these effects resets their durations."
                 }
               ],
               "traitsLabel": "Floor effects"
@@ -1102,61 +1102,61 @@
               "label": "Floor 2",
               "boss": "Stonewall Bracer",
               "types": [
-                "Spectro"
+                "Glacio"
               ],
               "level": 75,
               "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_185_UI.webp",
               "traits": [
                 {
                   "name": "",
-                  "desc": "Enemy Spectro RES decreases by 10%"
+                  "desc": "Enemy Glacio RES decreases by 10%"
                 },
                 {
                   "name": "",
-                  "desc": "Resonators ignore 25% of the enemy's DEF when dealing damage. When enemies are affected by Negative Statuses, their DMG taken is Amplified by 20%."
+                  "desc": "Casting Intro Skill increases ATK by 20% for 15s. Casting Resonance Skill grants 30% Resonance Liberation DMG Bonus for 5s. Retriggering these effects resets their durations."
                 }
               ],
               "traitsLabel": "Floor effects",
               "others": [
-                "Fusion Warrior"
+                "Havoc Warrior"
               ]
             },
             {
               "label": "Floor 3",
-              "boss": "Chop Chop",
+              "boss": "Fractsidus Milliner",
               "types": [
-                "Spectro"
+                "Glacio"
               ],
               "level": 80,
-              "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32028_UI.webp",
+              "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_32062_UI.webp",
               "traits": [
                 {
                   "name": "",
-                  "desc": "Enemy Spectro RES decreases by 10%"
+                  "desc": "Enemy Glacio RES decreases by 10%"
                 },
                 {
                   "name": "",
-                  "desc": "Resonators ignore 25% of the enemy's DEF when dealing damage. When enemies are affected by Negative Statuses, their DMG taken is Amplified by 20%."
+                  "desc": "Casting Intro Skill increases ATK by 20% for 15s. Casting Resonance Skill grants 30% Resonance Liberation DMG Bonus for 5s. Retriggering these effects resets their durations."
                 }
               ],
               "traitsLabel": "Floor effects"
             },
             {
               "label": "Floor 4",
-              "boss": "Dragon of Dirge",
+              "boss": "Impermanence Heron",
               "types": [
-                "Spectro"
+                "Glacio"
               ],
               "level": 90,
-              "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_33013_UI.webp",
+              "image": "https://api-v2.encore.moe/resource/Data/Game/Aki/UI/UIResources/Common/Image/IconMonsterHead/T_IconMonsterHead_995_UI.webp",
               "traits": [
                 {
                   "name": "",
-                  "desc": "Enemy Spectro RES decreases by 10%"
+                  "desc": "Enemy Glacio RES decreases by 10%"
                 },
                 {
                   "name": "",
-                  "desc": "Resonators ignore 25% of the enemy's DEF when dealing damage. When enemies are affected by Negative Statuses, their DMG taken is Amplified by 20%."
+                  "desc": "Casting Intro Skill increases ATK by 20% for 15s. Casting Resonance Skill grants 30% Resonance Liberation DMG Bonus for 5s. Retriggering these effects resets their durations."
                 }
               ],
               "traitsLabel": "Floor effects"
@@ -1166,165 +1166,17 @@
       ],
       "source": {
         "name": "encore.moe",
-        "page": "Season 42",
+        "page": "Season 43",
         "url": "https://encore.moe/toa"
       },
-      "updatedAt": "2026-11-11"
+      "updatedAt": "2026-12-07"
     },
     "da": {
-      "periodStart": "2026-11-20T04:00",
-      "periodEnd": "2026-12-04T04:00",
-      "title": "Deadly Assault",
-      "typesLabel": "Weak to",
-      "effects": [
-        {
-          "name": "Sweeping Frost",
-          "desc": "Agents' Wind DMG increases by 30%. When attacks hit enemies, ignore 30% of their Wind RES.\nAttack specialty Agents' CRIT DMG increases by 40% and Basic Attack DMG increases by 50%."
-        },
-        {
-          "name": "Surging Thunder",
-          "desc": "Agents' DEF increases by 10%, and their Sharp DMG increases by 15%.\nAfter an Agent uses an EX Special Attack, Special Attack, or Ultimate, Electric DMG and Wind DMG increases by 20% for 15s; repeated triggers reset the duration."
-        },
-        {
-          "name": "Spirit Zenith",
-          "desc": "Anomaly specialty Agents' ATK increases by 10%, and Fire and Wind Anomaly Buildup Rate increases by 10%.\nWhen an Agent deals Attribute Anomaly DMG and triggers a critical hit, the whole squad gains 20 Energy, and Attribute Anomaly DMG increases by 20% for 20s. This effect can trigger once every 20s."
-        }
-      ],
-      "choices": [],
-      "difficulties": [
-        {
-          "key": "trial",
-          "name": "Trial Mode",
-          "level": 70,
-          "confirmed": true,
-          "parts": [
-            {
-              "label": "First Challenge",
-              "boss": "Infernal Revenant",
-              "types": [
-                "Wind",
-                "Ice"
-              ],
-              "resist": [
-                "Physical"
-              ],
-              "level": 70,
-              "traits": [
-                {
-                  "name": "",
-                  "desc": "After Infernal Revenant enters the Infernal state, the Attribute Anomaly DMG it takes is reduced by 30%; every time is triggered, the Boss gains 1 stack of Overheat; triggering Defensive Assist or Perfect Dodge 2 times in total applies 1 stack of Overheat on the Boss, and each stack of Overheat increases CRIT DMG of the whole squad by 25%, stacking up to 3 times and lasting 20s. Triggering Defensive Assist or retriggering Overheat resets the duration."
-                },
-                {
-                  "name": "",
-                  "desc": "Successfully triggering Shutdown grants 2000 Performance Points; each flint shattered grants 1000 Performance Points, up to a maximum of 5000 Performance Points."
-                }
-              ],
-              "traitsLabel": "Mechanics",
-              "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/12/Enemy_Infernal_Revenant.png/revision/latest/scale-to-width-down/240?cb=20260803005415"
-            },
-            {
-              "label": "Second Challenge",
-              "boss": "Kusarikku",
-              "types": [
-                "Fire",
-                "Electric"
-              ],
-              "resist": [
-                "Ice"
-              ],
-              "level": 70,
-              "note": "Suitable for Agents with Armorer specialty.",
-              "traits": [
-                {
-                  "name": "",
-                  "desc": "Attribute Anomaly DMG taken by Kusarikku is reduced by 40%."
-                },
-                {
-                  "name": "",
-                  "desc": "When an Agent successfully uses a Defensive Assist against Kusarikku's , applies 1 stack of Exposed to Kusarikku. When Kusarikku becomes Stunned, applies 2 stacks of Exposed. Each stack of Exposed increases the Laceration DMG Kusarikku receives by 10%. Exposed can stack up to 4 times and lasts 30s. Repeated triggers reset the duration."
-                },
-                {
-                  "name": "",
-                  "desc": "After Kusarikku activates Corruptive Barrier, use Defensive Assist to counter Kusarikku's and leave it Impaired to gain 1000 Performance Points; successfully countering a with Defensive Assist grants 700 Performance Points; executing a Shutdown on Kusarikku's grants 2000 Performance Points. A maximum of 5000 Performance Points can be obtained."
-                }
-              ],
-              "traitsLabel": "Mechanics",
-              "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/d/d2/Enemy_Kusarikku.png/revision/latest/scale-to-width-down/240?cb=20260909034235"
-            },
-            {
-              "label": "Third Challenge",
-              "boss": "Phaethon of the Scorched Horizon",
-              "types": [
-                "Wind",
-                "Ice"
-              ],
-              "resist": [
-                "Physical"
-              ],
-              "level": 70,
-              "note": "Suitable for Agents with Anomaly specialty.",
-              "traits": [
-                {
-                  "name": "",
-                  "desc": "After Scorched Horizon activates Gale Scorcher, they gain 5 stacks of Into Flames. Each stack of Into Flames increases DMG dealt by 10% and reduces CRIT DMG taken by 25%. With Into Flames stacks, every time Scorched Horizon is inflicted with an Anomaly, one stack of Into Flames is lost, and subsequent Abloom DMG taken increases by 10% for 15s (max 3 stacks). Repeated triggers reset the duration."
-                },
-                {
-                  "name": "",
-                  "desc": "When Scorched Horizon is in Gale Scorcher state, Impairing them grants 1,250 Performance Points. Striking down Scorched Horizon when they're attacking in mid-air grants 1,500 Performance Points. Performing a Shutdown against Scorched Horizon's grants 2,000 Performance Points. Max 5,000 Performance Points."
-                }
-              ],
-              "traitsLabel": "Mechanics",
-              "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/7/77/Enemy_Phaethon_of_the_Scorched_Horizon.png/revision/latest/scale-to-width-down/240?cb=20260506204905"
-            }
-          ]
-        },
-        {
-          "key": "adversity",
-          "name": "Adversity Mode",
-          "level": 70,
-          "confirmed": true,
-          "parts": [
-            {
-              "label": "Adversity Mode",
-              "boss": "Integrated - Girtablullu",
-              "types": [
-                "Wind",
-                "Fire"
-              ],
-              "resist": [],
-              "level": 70,
-              "traits": [
-                {
-                  "name": "",
-                  "desc": "When an Agent's attack hits a Boss, the Boss gains 1 point of Dissonance. The same Agent can apply 1 point of Dissonance at most once every 1s."
-                },
-                {
-                  "name": "",
-                  "desc": "When a Boss accumulates 10 points of Dissonance, all Dissonance points are immediately removed and the Boss enters the Dissonant state. While in the Dissonant state, Attribute Anomaly DMG dealt to the Boss increases by 20%, CRIT DMG increases by 120%, Sharp DMG dealt to the Boss increases by 65%, and Laceration DMG increases by 25% for 10s. Re-entering the Dissonant state resets the duration."
-                },
-                {
-                  "name": "",
-                  "desc": "When an Agent successfully inflicts an Attribute Anomaly on a Boss, the whole squad's Anomaly Proficiency increases by 20 points for 10s, and repeated triggers reset the duration."
-                },
-                {
-                  "name": "",
-                  "desc": "Each time you successfully parry an attack from Girtablullu's summoned minions and trigger Active Conversion, you gain 500 Performance Points; successfully triggering against Girtablullu's attacks grants 1000 Performance Points, up to 3 times; if you successfully break the Corruptive Barrier within 25s of Girtablullu first activating , you gain 1500 Performance Points. A maximum of 5,000 Performance Points can be obtained."
-                }
-              ],
-              "traitsLabel": "Mechanics",
-              "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/5/50/Enemy_Integrated_-_Girtablullu.png/revision/latest/scale-to-width-down/240?cb=20260803005102"
-            }
-          ]
-        }
-      ],
-      "source": {
-        "name": "Zenless Zone Zero Wiki",
-        "page": "Deadly Assault/2026-11-20",
-        "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault/2026-11-20"
-      },
-      "updatedAt": "2026-11-23",
+      "periodStart": "2026-12-04T04:00",
+      "periodEnd": "2026-12-18T04:00",
+      "notFound": true,
       "flagged": [
-        "**Deadly Assault**: the wiki says this period ends 2026-12-02T03:59, but resets.json expects 2026-12-04T04:00. Check the in-game timer and fix resets.json if the wiki is right."
+        "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (3 days ago)."
       ]
     }
   },
