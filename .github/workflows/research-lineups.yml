@@ -28,12 +28,12 @@ jobs:
         id: research
         run: node scripts/research-lineups.mjs
 
-      # Save new lineups straight to the live site
+      # Save new lineups, and any reset date the wiki moved, straight to the live site
       - name: Commit lineups
         run: |
           git config user.name "reset-bot"
           git config user.email "reset-bot@users.noreply.github.com"
-          git add lineups.json
+          git add lineups.json resets.json
           git diff --cached --quiet && exit 0
           git commit -m "Updated endgame lineups from the wiki"
           git pull --rebase

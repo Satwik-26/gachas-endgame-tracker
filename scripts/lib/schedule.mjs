@@ -33,4 +33,13 @@ export function currentPeriod(mode, now = serverNow()) {
 export const nextOnSchedule = mode => currentPeriod(mode).next
 
 // Two server-local times within a day and a half of each other (wiki times can say 06:00 on patch day)
+// A reset the wiki has moved by whole weeks, as the new date on the schedule's own weekday and time.
+// null when the wiki agrees, the mode isn't a cycle, the shift is over one cycle, or the date isn't in the future.
+export function shiftedReset(mode, expected, wikiEnd, now = serverNow()) {
+  if (mode.type !== 'cycle' || !wikiEnd) return null
+  const weeks = Math.round((toMs(wikiEnd) - toMs(expected)) / (7 * DAY))
+  const proposed = toStr(toMs(expected) + weeks * 7 * DAY)
+  return weeks && Math.abs(weeks) * 7 <= mode.days && toMs(proposed) > now && nearTime(wikiEnd, proposed) ? proposed : null
+}
+
 export const nearTime = (a, b, tolerance = 36 * HOUR) => !!a && !!b && Math.abs(toMs(a) - toMs(b)) <= tolerance

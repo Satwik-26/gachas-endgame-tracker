@@ -1,8 +1,11 @@
 name: Verify reset schedule
 
+# Weekly schedule switched off Dec 2026: Google ended free web search for the Gemini models this key
+# can use, so every run failed. The daily lineup bot now applies reset dates the wiki moves
+# (see scripts/research-lineups.mjs). To bring this back, add a working key and restore:
+#   schedule:
+#     - cron: '0 2 * * 1'   # every Monday 02:00 UTC
 on:
-  schedule:
-    - cron: '0 2 * * 1'   # every Monday 02:00 UTC
   workflow_dispatch:      # "Run workflow" button for manual checks
 
 permissions:

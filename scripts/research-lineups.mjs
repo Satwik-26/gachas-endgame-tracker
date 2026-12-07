@@ -15,11 +15,13 @@
 //   - A lineup marked "locked": true (fixed by hand) is left alone until the next reset.
 //   - A GitHub issue is opened, once per problem, if a period is still missing from the wiki after a few
 //     days, a difficulty is incomplete, or the wiki's period dates disagree with resets.json.
+//   - If the wiki moves a cycle mode's next reset by whole weeks (at most one cycle) and still says so on the
+//     next day's run, the new date is saved to resets.json as an override. Cycle lengths are never changed.
 //
 // Node 20+. No API keys needed.
 
 import { readFile, writeFile } from 'node:fs/promises'
-import { DAY, toStr, serverNow, currentPeriod, nearTime } from './lib/schedule.mjs'
+import { DAY, toStr, toMs, serverNow, currentPeriod, nearTime, shiftedReset } from './lib/schedule.mjs'
 import hsr from './lineups/hsr.mjs'
 import zzz from './lineups/zzz.mjs'
 import genshin from './lineups/genshin.mjs'
@@ -42,7 +44,7 @@ const before = JSON.stringify(data)
 const today = new Date().toISOString().slice(0, 10)
 
 // ---------- Main ----------
-const saved = [], review = [], skipped = [], failed = []
+const saved = [], review = [], skipped = [], failed = [], moved = []
 let attempted = 0
 const bossList = d => d.parts.map(p => p.boss || '?').join(', ')
 // Flag each problem once: remember what was already reported for this period
@@ -115,7 +117,17 @@ for (const [id, { game, reader }] of Object.entries(MODES)) {
     flagOnce(entry, existing, samePeriod, `**${mode.name}** — ${d.name}: the wiki's data is incomplete so far (${bossList(d)}). It is shown as unconfirmed and will update when the wiki does.`)
   }
   if (period.end && !reader.endsEarly && !nearTime(period.end, periodEnd)) {
-    flagOnce(entry, existing, samePeriod, `**${mode.name}**: the wiki says this period ends ${period.end}, but ${SCHEDULE_FILE} expects ${periodEnd}. Check the in-game timer and fix ${SCHEDULE_FILE} if the wiki is right.`)
+    const newEnd = shiftedReset(mode, periodEnd, period.end)
+    const problem = `**${mode.name}**: the wiki says this period ends ${period.end}, but ${SCHEDULE_FILE} expects ${periodEnd}. ` + (newEnd
+      ? `The bot will move the reset to ${newEnd} if the wiki still says so on the next run.`
+      : `Check the in-game timer and fix ${SCHEDULE_FILE} if the wiki is right (the bot only applies whole-week shifts of up to one cycle).`)
+    // Applied on the second run that sees it, so a single bad wiki edit can't move a countdown
+    if (newEnd && samePeriod && existing.flagged?.includes(problem)) {
+      const source = period.source?.name || game.wikiName
+      mode.overrides = [...(mode.overrides || []), { date: newEnd, reason: `This period lasts ${Math.round((toMs(newEnd) - prev) / (7 * DAY))} weeks instead of the usual ${mode.days / 7} (${source}).` }]
+      entry.periodEnd = newEnd
+      moved.push(`**${mode.name}**: next reset moved from ${periodEnd} to ${newEnd}, as [${period.page}](${pageUrl}) has said for two runs. Cycle stays ${mode.days} days.`)
+    } else flagOnce(entry, existing, samePeriod, problem)
   }
   if (!entry.flagged) delete entry.flagged
 
@@ -128,11 +140,13 @@ for (const [id, { game, reader }] of Object.entries(MODES)) {
 }
 
 if (JSON.stringify(data) !== before) await writeFile(FILE, JSON.stringify(data, null, 2) + '\n')
+if (moved.length) await writeFile(SCHEDULE_FILE, JSON.stringify(schedule, null, 2) + '\n')
 
 // ---------- Summary ----------
 const lines = [`Lineup update on ${today} (from the wiki).`, '']
 lines.push(saved.length ? '### Updated' : 'No lineup changes.')
 saved.forEach(s => lines.push(`- ${s}`))
+if (moved.length) { lines.push('', '### Schedule changed automatically'); moved.forEach(m => lines.push(`- ${m}`)) }
 if (review.length) { lines.push('', '### Needs your review'); review.forEach(r => lines.push(`- ${r}`)) }
 if (skipped.length) lines.push('', `Unchanged: ${skipped.join(', ')}.`)
 if (failed.length) lines.push('', `Couldn't reach the wiki for: ${failed.join(', ')}. The next run tries again.`)
@@ -140,6 +154,6 @@ if (failed.length) lines.push('', `Couldn't reach the wiki for: ${failed.join(',
 await writeFile('lineups-summary.md', lines.join('\n') + '\n')
 console.log(lines.join('\n'))
 if (process.env.GITHUB_STEP_SUMMARY) await writeFile(process.env.GITHUB_STEP_SUMMARY, lines.join('\n') + '\n', { flag: 'a' })
-if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `needs_review=${review.length > 0}\n`, { flag: 'a' })
+if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `needs_review=${review.length + moved.length > 0}\n`, { flag: 'a' })
 // Fail the run only if the wiki couldn't be reached at all, so an outage still shows up red in Actions
 if (failed.length && failed.length === attempted) process.exit(1)
