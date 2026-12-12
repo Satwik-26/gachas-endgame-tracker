@@ -741,18 +741,18 @@
       "updatedAt": "2026-11-12"
     },
     "sd": {
-      "periodStart": "2026-11-27T04:00",
-      "periodEnd": "2026-12-11T04:00",
+      "periodStart": "2026-12-11T04:00",
+      "periodEnd": "2026-12-25T04:00",
       "title": "Critical Node",
       "typesLabel": "Weak to",
       "effects": [
         {
           "name": "Frontier buff 1",
-          "desc": "Attack specialty Agents' Wind DMG increases by 30% and CRIT DMG increases by 40%."
+          "desc": "Agent DEF increases by 15%, and Sharp DMG increases by 20%."
         },
         {
           "name": "Frontier buff 2",
-          "desc": "After an Agent uses EX Special Attack, attacks ignore 20% of the enemy's Wind RES on hit for 15s; repeated triggers reset the duration."
+          "desc": "When an Armorer specialty Agent's attack hits an enemy, it ignores 20% of the enemy's Fire DMG RES. After Defensive Assist hits an enemy, it also builds up 5% Daze on the target."
         }
       ],
       "choices": [],
@@ -765,39 +765,66 @@
           "parts": [
             {
               "label": "Room 1",
-              "boss": "Autonomous Tactical Unit - Conqueror",
+              "boss": "Metamorphosed - Tepes",
               "types": [
-                "Wind",
+                "Fire",
                 "Electric"
               ],
               "resist": [
-                "Physical"
+                "Ice"
               ],
               "level": 70,
               "traits": [
                 {
                   "name": "",
-                  "desc": "Attack specialty Agents' Wind DMG increases by 30% and CRIT DMG increases by 40%."
+                  "desc": "Agent DEF increases by 15%, and Sharp DMG increases by 20%."
                 },
                 {
                   "name": "",
-                  "desc": "After an Agent uses EX Special Attack, attacks ignore 20% of the enemy's Wind RES on hit for 15s; repeated triggers reset the duration."
+                  "desc": "When an Armorer specialty Agent's attack hits an enemy, it ignores 20% of the enemy's Fire DMG RES. After Defensive Assist hits an enemy, it also builds up 5% Daze on the target."
                 }
               ],
               "traitsLabel": "Room buffs",
               "others": [
-                "Special Anti-Riotboo",
-                "City Guardboo",
-                "Airspace Patrolboo"
+                "Special Offensive - Lightfoot Rover",
+                "Special Offensive - Light Jaeger"
               ],
-              "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/1/19/Enemy_Autonomous_Tactical_Unit_-_Conqueror.png/revision/latest/scale-to-width-down/240?cb=20260909034227"
+              "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/0/0c/Enemy_Metamorphosed_-_Tepes.png/revision/latest/scale-to-width-down/240?cb=20261021224349"
             },
             {
               "label": "Room 2",
-              "boss": "Miasmic - Autonomous Support Unit - Terror Raptor",
+              "boss": "Metamorphosed - Avarus",
               "types": [
                 "Fire",
-                "Electric"
+                "Ether"
+              ],
+              "resist": [
+                "Ice"
+              ],
+              "level": 70,
+              "traits": [
+                {
+                  "name": "",
+                  "desc": "Anomaly specialty Agents' Fire Anomaly Buildup Rate increases by 10%, and Fire Anomaly DMG dealt increases by 10%."
+                },
+                {
+                  "name": "",
+                  "desc": "When an Agent deals Attribute Anomaly DMG and triggers a critical hit, the whole squad recovers 20 Energy and their Anomaly Proficiency increases by 60 for 20s. This effect can trigger once every 20s."
+                }
+              ],
+              "traitsLabel": "Room buffs",
+              "others": [
+                "Corrupted Bandit - Frenzied Maniac",
+                "Corrupted Bandit - Wicked Wraith"
+              ],
+              "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/44/Enemy_Metamorphosed_-_Avarus.png/revision/latest/scale-to-width-down/240?cb=20260618093737"
+            },
+            {
+              "label": "Room 3",
+              "boss": "Autonomous Assault Unit - Airspace Sentinel",
+              "types": [
+                "Ice",
+                "Wind"
               ],
               "resist": [
                 "Ether"
@@ -806,58 +833,29 @@
               "traits": [
                 {
                   "name": "",
-                  "desc": "Armorer specialty Agents' DEF increases by 15%, and Sharp DMG increases by 15%."
+                  "desc": "Attack specialty Agents' Wind DMG increases by 30%, and their ATK increases by 10%."
                 },
                 {
                   "name": "",
-                  "desc": "When an Agent's attack hits an enemy, it ignores 10% of the enemy's Fire RES and Electric RES."
+                  "desc": "After an Agent uses EX Special Attack, attacks ignore 20% of the enemy's Wind DMG RES on hit, and Basic Attack DMG increases by 40%, lasting 15s. Repeated triggers reset the duration."
                 }
               ],
               "traitsLabel": "Room buffs",
               "others": [
-                "Miasmic Trooper - Shieldguard",
-                "Lahmu",
-                "Miasmic Trooper - Cannoneer"
+                "Miasmic - Frenzied Maniac",
+                "Miasmic - Trinox"
               ],
-              "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/9/92/Enemy_Miasmic_-_Autonomous_Support_Unit_-_Terror_Raptor.png/revision/latest/scale-to-width-down/240?cb=20250906184943"
-            },
-            {
-              "label": "Room 3",
-              "boss": "Miasmic - Thracian",
-              "types": [
-                "Ether",
-                "Wind"
-              ],
-              "resist": [
-                "Electric"
-              ],
-              "level": 70,
-              "traits": [
-                {
-                  "name": "",
-                  "desc": "Agents' Anomaly Proficiency increases by 30. After Stunning an enemy, their Stun recovery rate decreases by 10% for 15s; repeated triggers reset the duration."
-                },
-                {
-                  "name": "",
-                  "desc": "While in Ether Veil, Agent ATK increases by 15%, and attacks ignore 20% of the enemy's Ether RES."
-                }
-              ],
-              "traitsLabel": "Room buffs",
-              "others": [
-                "Ionized - Farbauti",
-                "Ionized - Dullahan"
-              ],
-              "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/26/Enemy_Miasmic_-_Thracian.png/revision/latest/scale-to-width-down/240?cb=20250607225115"
+              "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/5/50/Enemy_Autonomous_Assault_Unit_-_Airspace_Sentinel.png/revision/latest/scale-to-width-down/240?cb=20260618093740"
             }
           ]
         }
       ],
       "source": {
         "name": "Zenless Zone Zero Wiki",
-        "page": "Shiyu Defense/Critical Node/2026-11-27",
-        "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-11-27"
+        "page": "Shiyu Defense/Critical Node/2026-12-11",
+        "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-12-11"
       },
-      "updatedAt": "2026-11-28"
+      "updatedAt": "2026-12-12"
     },
     "toa": {
       "periodStart": "2026-12-07T04:00",
@@ -1180,7 +1178,8 @@
         "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (4 days ago).",
         "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (5 days ago).",
         "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (6 days ago).",
-        "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (7 days ago)."
+        "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (7 days ago).",
+        "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (8 days ago)."
       ]
     }
   },
