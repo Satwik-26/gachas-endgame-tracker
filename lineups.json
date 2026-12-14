@@ -236,13 +236,13 @@
       "updatedAt": "2026-11-16"
     },
     "moc": {
-      "periodStart": "2026-11-02T04:00",
-      "periodEnd": "2026-12-14T04:00",
-      "title": "Survival of the Fittest",
+      "periodStart": "2026-12-14T04:00",
+      "periodEnd": "2027-01-25T04:00",
+      "title": "Echo of Darkness",
       "effects": [
         {
           "name": "Memory Turbulence",
-          "desc": "When an ally target uses their Ultimate, they gain 5 Punchlines.\nAt the start of each Cycle, Aha immediately gains 1 extra turn with a fixed 20 Punchlines taken into account. This turn does not consume Punchlines."
+          "desc": "Basic ATK DMG dealt by all ally targets increases by 50%. After an ally character uses Basic ATK, adds 1 Hit(s) Per Action to \"Memory Turbulence,\" up to 15 hit(s).\nAt the start of each Cycle, each hit of \"Memory Turbulence\" deals 1 instance of True DMG to one random enemy target."
         }
       ],
       "choices": [],
@@ -255,30 +255,31 @@
           "parts": [
             {
               "label": "Node 1",
-              "boss": "Borisin Warhead: Hoolay",
+              "boss": "Harbinger of Death: Swarm Nightmare",
               "types": [
-                "Fire",
-                "Wind"
+                "Physical",
+                "Fire"
               ],
-              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/b/b5/Enemy_Borisin_Warhead_Hoolay.png/revision/latest/scale-to-width-down/240?cb=20240910015333"
+              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/d/da/Enemy_Harbinger_of_Death_Swarm_Nightmare.png/revision/latest/scale-to-width-down/240?cb=20260725081629"
             },
             {
               "label": "Node 2",
-              "boss": "Blood of the Fallen God: Yabuli",
+              "boss": "The Giver, Master of Legions, Lance of Fury",
               "types": [
-                "Quantum",
-                "Imaginary"
+                "Ice",
+                "Lightning"
               ],
-              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/5/52/Enemy_Blood_of_the_Fallen_God_Yabuli.png/revision/latest/scale-to-width-down/240?cb=20260928132122"
+              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/8/87/Enemy_The_Giver%2C_Master_of_Legions%2C_Lance_of_Fury.png/revision/latest/scale-to-width-down/240?cb=20260725083344"
             },
             {
               "label": "Node 3",
-              "boss": "Ichor Memosprite: Judge of Oblivion",
+              "boss": "Alloy Mechatron: King Pom-Pom",
               "types": [
-                "Physical"
+                "Fire",
+                "Imaginary"
               ],
               "corruption": "Corruption Level 3 (Voracity Corrosion)",
-              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/e/ea/Enemy_Ichor_Memosprite_Judge_of_Oblivion.png/revision/latest/scale-to-width-down/240?cb=20260725081817"
+              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/a/a3/Enemy_Alloy_Mechatron_King_Pom-Pom.png/revision/latest/scale-to-width-down/240?cb=20260725075840"
             }
           ]
         },
@@ -290,31 +291,31 @@
           "parts": [
             {
               "label": "Node 1",
-              "boss": "Borisin Warhead: Hoolay",
+              "boss": "Harbinger of Death: Swarm Nightmare",
               "types": [
-                "Fire",
-                "Wind"
+                "Physical",
+                "Fire"
               ],
-              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/b/b5/Enemy_Borisin_Warhead_Hoolay.png/revision/latest/scale-to-width-down/240?cb=20240910015333"
+              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/d/da/Enemy_Harbinger_of_Death_Swarm_Nightmare.png/revision/latest/scale-to-width-down/240?cb=20260725081629"
             },
             {
               "label": "Node 2",
-              "boss": "Blood of the Fallen God: Yabuli",
+              "boss": "The Giver, Master of Legions, Lance of Fury",
               "types": [
-                "Quantum",
-                "Imaginary"
+                "Ice",
+                "Lightning"
               ],
-              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/5/52/Enemy_Blood_of_the_Fallen_God_Yabuli.png/revision/latest/scale-to-width-down/240?cb=20260928132122"
+              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/8/87/Enemy_The_Giver%2C_Master_of_Legions%2C_Lance_of_Fury.png/revision/latest/scale-to-width-down/240?cb=20260725083344"
             }
           ]
         }
       ],
       "source": {
         "name": "Honkai: Star Rail Wiki",
-        "page": "Forgotten Hall/Stages/4.6",
-        "url": "https://honkai-star-rail.fandom.com/wiki/Forgotten_Hall/Stages/4.6"
+        "page": "Forgotten Hall/Stages/4.7",
+        "url": "https://honkai-star-rail.fandom.com/wiki/Forgotten_Hall/Stages/4.7"
       },
-      "updatedAt": "2026-11-02"
+      "updatedAt": "2026-12-14"
     },
     "pf": {
       "periodStart": "2026-11-30T04:00",
@@ -1181,7 +1182,8 @@
         "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (6 days ago).",
         "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (7 days ago).",
         "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (8 days ago).",
-        "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (9 days ago)."
+        "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (9 days ago).",
+        "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (10 days ago)."
       ]
     }
   },
