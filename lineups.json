@@ -1164,22 +1164,166 @@
       "updatedAt": "2026-12-07"
     },
     "da": {
-      "periodStart": "2026-12-04T04:00",
-      "periodEnd": "2026-12-18T04:00",
-      "notFound": true,
-      "flagged": [
-        "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (3 days ago).",
-        "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (4 days ago).",
-        "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (5 days ago).",
-        "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (6 days ago).",
-        "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (7 days ago).",
-        "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (8 days ago).",
-        "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (9 days ago).",
-        "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (10 days ago).",
-        "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (11 days ago).",
-        "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (12 days ago).",
-        "**Deadly Assault**: the wiki still has no page for the period that started 2026-12-04T04:00 (13 days ago)."
-      ]
+      "periodStart": "2026-12-18T04:00",
+      "periodEnd": "2027-01-01T04:00",
+      "title": "Deadly Assault",
+      "typesLabel": "Weak to",
+      "effects": [
+        {
+          "name": "Pierce",
+          "desc": "Armorer specialty Agents gain 20% Fire DMG and 20% Sharp DMG. After an attack hits an enemy, it increases their Stun DMG Multiplier by 15% for 10s. Repeated triggers reset the duration, and this effect cannot stack.\nWhen an Agent triggers Maim, they restore 300 Decibels. This effect can trigger once every 10s."
+        },
+        {
+          "name": "Ruinveil",
+          "desc": "Daze dealt to enemies by Stun specialty Agents increases by 15%.\nAfter an Agent uses Ultimate, their DMG dealt increases by 30% and their CRIT DMG increases by 40% for 30s. Repeated triggers reset the duration."
+        },
+        {
+          "name": "Reverse Surge",
+          "desc": "When 2/3 Anomaly specialty Agents are in the squad, the whole squad's ATK increases by 10%/20% respectively.\nWhen an Agent inflicts Attribute Anomaly on an enemy, the whole squad restores 10 Energy. This effect can trigger once every 15s."
+        }
+      ],
+      "choices": [],
+      "difficulties": [
+        {
+          "key": "trial",
+          "name": "Trial Mode",
+          "level": 70,
+          "confirmed": true,
+          "parts": [
+            {
+              "label": "First Challenge",
+              "boss": "Newborn Chain - Nameless Kelim",
+              "types": [
+                "Fire"
+              ],
+              "resist": [
+                "Ice"
+              ],
+              "level": 70,
+              "note": "Suitable for Agents with Armorer specialty.",
+              "traits": [
+                {
+                  "name": "",
+                  "desc": "After triggering Shutdown against a Boss's Control Skill, the Boss's Stun DMG Multiplier increases by 35% and the whole squad deals 30% more Laceration DMG. While the Boss is stunned, the whole squad deals 15% more Laceration DMG."
+                },
+                {
+                  "name": "",
+                  "desc": "The Boss takes 40% less Anomaly DMG."
+                },
+                {
+                  "name": "",
+                  "desc": "Successfully stunning a split cline grants 2000 Performance Points."
+                },
+                {
+                  "name": "",
+                  "desc": "Performing Shutdown on a Boss's Control Skill grants 2000 Performance Points."
+                },
+                {
+                  "name": "",
+                  "desc": "Successfully breaking a Creator Ritual Sword grants 1500 Performance Points, up to a maximum of 5000 Performance Points."
+                }
+              ],
+              "traitsLabel": "Mechanics",
+              "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/c/c7/Enemy_Newborn_Chain_-_Nameless_Kelim.png/revision/latest/scale-to-width-down/240?cb=20261203100915"
+            },
+            {
+              "label": "Second Challenge",
+              "boss": "Ye Shiyuan the Thrall",
+              "types": [
+                "Ice",
+                "Physical",
+                "Wind"
+              ],
+              "resist": [
+                "Electric"
+              ],
+              "level": 70,
+              "note": "Suitable for Agents with Stun specialty.",
+              "traits": [
+                {
+                  "name": "",
+                  "desc": "When Sobek and The Thrall alternate turns, The Thrall gains 1 stack of Contract and Self-Sacrifice. Contract and Self-Sacrifice can stack up to 3 times. Each stack of Contract increases All-Attribute Anomaly Buildup RES by 15%, each stack of Self-Sacrifice reduces The Thrall's DEF by 8%. When The Thrall is Stunned, CRIT DMG taken increases by 50%."
+                },
+                {
+                  "name": "",
+                  "desc": "When Agents inflict Weakened on Sobek and The Thrall, 1,500 Performance Points will be awarded. When an Agent eliminates Sobek, 2,000 Performance Points will be awarded. Up to a maximum of 5,000 Performance Points can be earned."
+                }
+              ],
+              "traitsLabel": "Mechanics",
+              "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/5/57/Enemy_Ye_Shiyuan_the_Thrall.png/revision/latest/scale-to-width-down/240?cb=20251126232024"
+            },
+            {
+              "label": "Third Challenge",
+              "boss": "Girtablullu",
+              "types": [
+                "Wind"
+              ],
+              "resist": [],
+              "level": 70,
+              "note": "Suitable for Agents with Anomaly specialty.",
+              "traits": [
+                {
+                  "name": "",
+                  "desc": "Whenever an Agent inflicts an Anomaly on the Boss, they apply 1 stack of Shadow to it. Each stack of Shadow increases the Boss's Anomaly DMG taken by 7.5% and additionally increases its Vortex DMG taken by 5% for 10s. Shadow can stack up to 3 times. The duration of each stack is calculated separately. During , applying Shadow to the Boss additionally reduces the Corruptive Barrier by 20% of its max value and accumulates 15% Daze (cannot be repeatedly triggered within 15s). When the Corruptive Barrier is broken, the Boss immediately gains max stacks of Shadow. When the Boss is Stunned, all Shadow stacks are removed and an equal number of Laceration stacks are applied. Each stack of Laceration reduces the Boss's Anomaly Buildup RES by 5% and increases its Stun DMG Multiplier by 10%. When the Boss's Stunned state ends, all Laceration stacks are removed."
+                },
+                {
+                  "name": "",
+                  "desc": "Each successful parry against Girtablullu's consecutive downward smashes after it activates Corruptive Barrier grants 1,000 Performance Points. Successfully triggering a against the final slam grants an additional 1,000 Performance Points. Successfully breaking the Corruptive Barrier grants 1,500 Performance Points. Maximum obtainable Performance Points: 5,000."
+                }
+              ],
+              "traitsLabel": "Mechanics",
+              "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/37/Enemy_Girtablullu.png/revision/latest/scale-to-width-down/240?cb=20260618093736"
+            }
+          ]
+        },
+        {
+          "key": "adversity",
+          "name": "Adversity Mode",
+          "level": 70,
+          "confirmed": true,
+          "parts": [
+            {
+              "label": "Adversity Mode",
+              "boss": "Integrated - Girtablullu - Stagnant Aberrant",
+              "types": [
+                "Fire"
+              ],
+              "resist": [],
+              "level": 70,
+              "traits": [
+                {
+                  "name": "",
+                  "desc": "When an Agent inflicts an Attribute Anomaly on an enemy, the target enemy gains 1 stack of Blight Mark of the corresponding attribute for 10s. Blight Mark can stack up to 3 times, and repeated triggers of the same attribute's Blight Mark reset the duration."
+                },
+                {
+                  "name": "",
+                  "desc": "For each stack of Blight Mark an enemy has, Attribute Anomaly DMG they take increases by 10%, and DMG taken by increases by 25%."
+                },
+                {
+                  "name": "",
+                  "desc": "When an enemy's Gash is removed upon Maim finalization, Sharp DMG dealt by the whole squad increases by 40%, and DMG taken by increases by 25%, stacking up to 2 times and lasting 60s. Repeated triggers reset the duration."
+                },
+                {
+                  "name": "",
+                  "desc": "When Impaired or Shutdown is inflicted on an enemy, the whole squad's Anomaly Proficiency increases by 40 and Laceration DMG increases by 15% for 15s. Repeated triggers reset the duration."
+                },
+                {
+                  "name": "",
+                  "desc": "Successfully inflicting Impaired grants 1000 Performance Points; successfully countering grants 500 Performance Points each time; preventing an enemy's Corruptive Barrier from completing its charge and rendering them Impaired grants 1,500 Performance Points. During the , when triggering Shutdown via , obtain the remaining Performance Points available from the current Control Skill. Maximum obtainable Performance Points: 5,000."
+                }
+              ],
+              "traitsLabel": "Mechanics",
+              "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/3/3f/Enemy_Integrated_-_Girtablullu_-_Stagnant_Aberrant.png/revision/latest/scale-to-width-down/240?cb=20261021224355"
+            }
+          ]
+        }
+      ],
+      "source": {
+        "name": "Zenless Zone Zero Wiki",
+        "page": "Deadly Assault/2026-12-18",
+        "url": "https://zenless-zone-zero.fandom.com/wiki/Deadly_Assault/2026-12-18"
+      },
+      "updatedAt": "2026-12-19"
     }
   },
   "tracked": [
