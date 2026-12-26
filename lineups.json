@@ -640,7 +640,7 @@
     "so": {
       "periodStart": "2026-12-23T10:00",
       "periodEnd": "2027-02-03T10:00",
-      "title": "Stygian Onslaught",
+      "title": "Frostblade Clash",
       "typesLabel": "Advantage",
       "effects": [],
       "choices": [],
@@ -651,24 +651,25 @@
         "page": "Stygian Onslaught/2026-12-23",
         "url": "https://genshin-impact.fandom.com/wiki/Stygian_Onslaught/2026-12-23"
       },
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-26",
       "flagged": [
-        "**Stygian Onslaught** — Stygian Onslaught: found the period on [Stygian Onslaught/2026-12-23](https://genshin-impact.fandom.com/wiki/Stygian_Onslaught/2026-12-23) but couldn't read its final stage."
+        "**Stygian Onslaught** — Stygian Onslaught: found the period on [Stygian Onslaught/2026-12-23](https://genshin-impact.fandom.com/wiki/Stygian_Onslaught/2026-12-23) but couldn't read its final stage.",
+        "**Stygian Onslaught** — Frostblade Clash: found the period on [Stygian Onslaught/2026-12-23](https://genshin-impact.fandom.com/wiki/Stygian_Onslaught/2026-12-23) but couldn't read its final stage."
       ]
     },
     "sd": {
-      "periodStart": "2026-12-11T04:00",
-      "periodEnd": "2026-12-25T04:00",
+      "periodStart": "2026-12-25T04:00",
+      "periodEnd": "2027-01-08T04:00",
       "title": "Critical Node",
       "typesLabel": "Weak to",
       "effects": [
         {
           "name": "Frontier buff 1",
-          "desc": "Agent DEF increases by 15%, and Sharp DMG increases by 20%."
+          "desc": "Agent Fire DMG increases by 30%."
         },
         {
           "name": "Frontier buff 2",
-          "desc": "When an Armorer specialty Agent's attack hits an enemy, it ignores 20% of the enemy's Fire DMG RES. After Defensive Assist hits an enemy, it also builds up 5% Daze on the target."
+          "desc": "After an Armorer specialty Agent uses EX Special Attack, their DEF increases by 10%, Sharp DMG increases by 20%, and Daze dealt by the whole squad increases by 20% for 15s. Repeated triggers reset the duration."
         }
       ],
       "choices": [],
@@ -681,6 +682,34 @@
           "parts": [
             {
               "label": "Room 1",
+              "boss": "A-H0L0 Type Intelligent Tactical Construct - Mirage Archer Unit",
+              "types": [
+                "Physical",
+                "Ether"
+              ],
+              "resist": [
+                "Fire"
+              ],
+              "level": 70,
+              "traits": [
+                {
+                  "name": "",
+                  "desc": "Anomaly specialty Agents' ATK increases by 15%."
+                },
+                {
+                  "name": "",
+                  "desc": "When an Agent inflicts an enemy with Electric Attribute Anomaly, the whole squad's Disorder DMG increases by 40% and their Anomaly Proficiency increases by 40 for 15s. Repeated triggers reset the duration."
+                }
+              ],
+              "traitsLabel": "Room buffs",
+              "others": [
+                "Assault Gunner",
+                "Autonomous Support Unit - Guardian MK II"
+              ],
+              "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/c/ce/Enemy_A-H0L0_Type_Intelligent_Tactical_Construct_-_Mirage_Archer_Unit.png/revision/latest/scale-to-width-down/240?cb=20260208191022"
+            },
+            {
+              "label": "Room 2",
               "boss": "Metamorphosed - Tepes",
               "types": [
                 "Fire",
@@ -693,85 +722,57 @@
               "traits": [
                 {
                   "name": "",
-                  "desc": "Agent DEF increases by 15%, and Sharp DMG increases by 20%."
+                  "desc": "Agent Fire DMG increases by 30%."
                 },
                 {
                   "name": "",
-                  "desc": "When an Armorer specialty Agent's attack hits an enemy, it ignores 20% of the enemy's Fire DMG RES. After Defensive Assist hits an enemy, it also builds up 5% Daze on the target."
+                  "desc": "After an Armorer specialty Agent uses EX Special Attack, their DEF increases by 10%, Sharp DMG increases by 20%, and Daze dealt by the whole squad increases by 20% for 15s. Repeated triggers reset the duration."
                 }
               ],
               "traitsLabel": "Room buffs",
               "others": [
                 "Special Offensive - Lightfoot Rover",
-                "Special Offensive - Light Jaeger"
+                "Miasmic Trooper - Shieldguard"
               ],
               "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/0/0c/Enemy_Metamorphosed_-_Tepes.png/revision/latest/scale-to-width-down/240?cb=20261021224349"
             },
             {
-              "label": "Room 2",
-              "boss": "Metamorphosed - Avarus",
-              "types": [
-                "Fire",
-                "Ether"
-              ],
-              "resist": [
-                "Ice"
-              ],
-              "level": 70,
-              "traits": [
-                {
-                  "name": "",
-                  "desc": "Anomaly specialty Agents' Fire Anomaly Buildup Rate increases by 10%, and Fire Anomaly DMG dealt increases by 10%."
-                },
-                {
-                  "name": "",
-                  "desc": "When an Agent deals Attribute Anomaly DMG and triggers a critical hit, the whole squad recovers 20 Energy and their Anomaly Proficiency increases by 60 for 20s. This effect can trigger once every 20s."
-                }
-              ],
-              "traitsLabel": "Room buffs",
-              "others": [
-                "Corrupted Bandit - Frenzied Maniac",
-                "Corrupted Bandit - Wicked Wraith"
-              ],
-              "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/4/44/Enemy_Metamorphosed_-_Avarus.png/revision/latest/scale-to-width-down/240?cb=20260618093737"
-            },
-            {
               "label": "Room 3",
-              "boss": "Autonomous Assault Unit - Airspace Sentinel",
+              "boss": "Miasmic - Thracian",
               "types": [
-                "Ice",
+                "Ether",
                 "Wind"
               ],
               "resist": [
-                "Ether"
+                "Electric"
               ],
               "level": 70,
               "traits": [
                 {
                   "name": "",
-                  "desc": "Attack specialty Agents' Wind DMG increases by 30%, and their ATK increases by 10%."
+                  "desc": "Agent Max HP increases by 15%, and Sheer DMG increases by 30%."
                 },
                 {
                   "name": "",
-                  "desc": "After an Agent uses EX Special Attack, attacks ignore 20% of the enemy's Wind DMG RES on hit, and Basic Attack DMG increases by 40%, lasting 15s. Repeated triggers reset the duration."
+                  "desc": "After a Rupture specialty Agent uses Ultimate, CRIT DMG increases by 30% for 20s. Repeated triggers reset the duration."
                 }
               ],
               "traitsLabel": "Room buffs",
               "others": [
-                "Miasmic - Frenzied Maniac",
-                "Miasmic - Trinox"
+                "Ionized - Farbauti",
+                "Ionized - Dullahan"
               ],
-              "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/5/50/Enemy_Autonomous_Assault_Unit_-_Airspace_Sentinel.png/revision/latest/scale-to-width-down/240?cb=20260618093740"
+              "image": "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/26/Enemy_Miasmic_-_Thracian.png/revision/latest/scale-to-width-down/240?cb=20250607225115"
             }
           ]
         }
       ],
       "source": {
         "name": "Zenless Zone Zero Wiki",
-        "page": "Shiyu Defense/Critical Node/2026-12-11",
-        "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-12-11"
+        "page": "Shiyu Defense/Critical Node/2026-12-25",
+        "url": "https://zenless-zone-zero.fandom.com/wiki/Shiyu_Defense/Critical_Node/2026-12-25"
       },
-      "updatedAt": "2026-12-12"
+      "updatedAt": "2026-12-26"
     },
     "toa": {
       "periodStart": "2026-12-07T04:00",
