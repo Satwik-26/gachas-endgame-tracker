@@ -1,13 +1,13 @@
 {
   "modes": {
     "as": {
-      "periodStart": "2026-11-16T04:00",
-      "periodEnd": "2026-12-28T04:00",
-      "title": "Navigator's Netherveil",
+      "periodStart": "2026-12-28T04:00",
+      "periodEnd": "2027-02-08T04:00",
+      "title": "Militant Celestial",
       "effects": [
         {
           "name": "Ruinous Embers",
-          "desc": "When an enemy target with \"Steadfast Safeguard\" is Weakness Broken, dispels control debuffs for all ally targets and activates their Ultimates.\nIncreases Skill DMG taken by all enemy targets by 25% and increases Elation DMG taken by 15%."
+          "desc": "When an enemy target with \"Steadfast Safeguard\" is Weakness Broken, dispels control debuffs for all ally targets and advances their action.\nIncreases Basic ATK DMG taken by all enemy targets by 25% and increases Elation DMG taken by all enemy targets by 15%."
         }
       ],
       "choices": [
@@ -15,16 +15,16 @@
           "label": "Node 1 buff",
           "options": [
             {
-              "name": "Magic Time",
-              "desc": "At the start of battle, when there are 1/2/3/4 Elation character(s) in the team, increases the Elation of all allies by 10%/20%/30%/60%."
+              "name": "Oppose With Tenderness",
+              "desc": "All allies' Elation DMG ignores 15% of enemy target's All-Type RES. When an enemy target's \"War Armor\" or \"Centirefined War Armor\" are broken, gains 3 Punchline points."
             },
             {
-              "name": "Empire of Wealth",
-              "desc": "When the character in position 1 in the lineup uses an Elation Skill, merrymakes by 20% and gains 10 Punchline."
+              "name": "Montane Gush",
+              "desc": "After an ally target uses their Ultimate, the CRIT DMG dealt by their Skill increases by 50% for 2 turn(s)."
             },
             {
-              "name": "Demon City's Collapse",
-              "desc": "Increases all ally characters' Skill DMG and Ultimate DMG dealt by 50]%. When an Ultimate is used, gain 10 Punchline."
+              "name": "Past Life: Shadowed Reverie",
+              "desc": "When there are 3 ally memosprites or more currently on the field, increases all allies' DMG dealt by 60%."
             }
           ]
         },
@@ -32,16 +32,16 @@
           "label": "Node 2 buff",
           "options": [
             {
-              "name": "Unstoppable Force",
-              "desc": "DMG dealt by memosprites ignores 20% of the target's DEF."
+              "name": "Land of Fertility",
+              "desc": "Increases Skill and Ultimate DMG dealt by all allies by 30%, and additionally increases Skill and Ultimate DMG dealt by the 1st character in the lineup by 30%."
             },
             {
-              "name": "Innervation",
-              "desc": "Increases all allies' Skill DMG by 30%. At the start of their turn, if their current HP percentage is equal to or lower than 1%, restores HP equal to 15% of their Max HP."
+              "name": "Tangled Chaos",
+              "desc": "After defeating enemy targets, increase Break DMG taken by all enemies by 5% to a max of 5 stack(s). This effect will also take effect on new enemies entering the battlefield."
             },
             {
-              "name": "Unstoppable Momentum",
-              "desc": "When a character uses Ultimate, increases their Weakness Break Efficiency by 100% and increases CRIT DMG by 40%, lasting for 3 turn(s)."
+              "name": "Battlefield of Wits",
+              "desc": "Increases DMG dealt by all allies' Basic ATK by 50%. After defeating an enemy target, advances the attacker's action by 10%."
             }
           ]
         },
@@ -49,16 +49,16 @@
           "label": "Node 3 buff",
           "options": [
             {
-              "name": "Land of Fertility",
-              "desc": "Increases Skill and Ultimate DMG dealt by all allies by 30%, and additionally increases Skill and Ultimate DMG dealt by the 1st character in the lineup by 30%."
+              "name": "Beaming Bliss",
+              "desc": "Increases Elation DMG taken by all enemies by 30%. When there is a character following the Path of Elation on the team, increases the Weakness Break Efficiency of all allies by 50%."
             },
             {
               "name": "Literary Brilliance",
               "desc": "Decreases the Wind RES and Lightning RES of all enemies by 40%."
             },
             {
-              "name": "Beaming Bliss",
-              "desc": "Increases Elation DMG taken by all enemies by 30%. When there is a character following the Path of Elation on the team, increases the Weakness Break Efficiency of all allies by 50%."
+              "name": "Armed Up",
+              "desc": "Increases Physical DMG dealt by all allies by 50%, and decreases all enemies' Physical RES by 20%."
             }
           ]
         }
@@ -72,7 +72,65 @@
           "parts": [
             {
               "label": "Node 1",
-              "boss": "The Long-Suffering Conductor",
+              "boss": "The Ravaged Unconquerable",
+              "types": [
+                "Fire",
+                "Ice",
+                "Lightning",
+                "Quantum"
+              ],
+              "traits": [
+                {
+                  "name": "Steadfast Safeguard",
+                  "desc": "Boss Mirage takes 50% less DMG. After its Weakness is broken, its action is additionally delayed and increases its DMG taken by 100%."
+                },
+                {
+                  "name": "Ironclad Renitence",
+                  "desc": "Boss Mirage and its summons have \"War Armor\", reducing DMG taken by them. In phase two, \"War Armor\" will be enhanced to \"Centirefined War Armor\", greatly increasing the maximum stack limit, and Boss Mirage will gain additional Toughness Protection."
+                },
+                {
+                  "name": "Taint of the Sublime",
+                  "desc": "In Phase 2, the max stack of Boss Mirage's \"Centirefined War Armor\" will increase."
+                },
+                {
+                  "name": "Protective Formation",
+                  "desc": "For every unit on the enemy's side of the field aside from Boss Mirage, all enemies receive less DMG and deal more DMG."
+                }
+              ],
+              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/1/10/Enemy_Savage_God%2C_Mad_King%2C_Incarnation_of_Strife.png/revision/latest/scale-to-width-down/240?cb=20260725082809"
+            },
+            {
+              "label": "Node 2",
+              "boss": "Unwaning Ageless Immortal",
+              "types": [
+                "Physical",
+                "Fire",
+                "Ice",
+                "Quantum"
+              ],
+              "traits": [
+                {
+                  "name": "Steadfast Safeguard",
+                  "desc": "Boss Mirage takes 50% less DMG. After Weakness is Broken, action gets additionally delayed and DMG taken increases by 100%."
+                },
+                {
+                  "name": "Bountiful Prosperity",
+                  "desc": "When the Boss Mirage's summons are defeated, it deals minor True DMG to this unit and slightly reduces its Toughness. If the defeated target is an Elite Enemy, it instead deals massive True DMG to this unit and massively reduces its Toughness. Then, it immediately summons new summons."
+                },
+                {
+                  "name": "Like a Deer With Wings",
+                  "desc": "The initial action value of the summons summoned via \"Heavenbound One And All\" and \"Heavenbound One And All: Enhanced\" is greatly advanced."
+                },
+                {
+                  "name": "Dazzling Halo",
+                  "desc": "While any type of \"\" effect is active, all enemy targets that are not Weakness Broken take reduced DMG and deal increased DMG."
+                }
+              ],
+              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/a/a8/Enemy_Abundant_Ebon_Deer.png/revision/latest/scale-to-width-down/240?cb=20260725075739"
+            },
+            {
+              "label": "Node 3",
+              "boss": "Super Idol: Center of Attention",
               "types": [
                 "Physical",
                 "Fire",
@@ -83,80 +141,22 @@
               "traits": [
                 {
                   "name": "Steadfast Safeguard",
-                  "desc": "Boss Mirage takes 50% less DMG. After Weakness is Broken, action gets additionally delayed and DMG taken increases by 100%."
+                  "desc": "Boss Mirage takes 50% less DMG. After Weakness is broken, action gets additionally delayed and DMG taken increases by 100%."
                 },
                 {
-                  "name": "Peak Friendship",
-                  "desc": "When \"Daybreak Squadron\" is summoned, it immediately uses \"Daybreak Will\" to enter the \"Daybreak Forcefield\" state. While \"Daybreak Squadron\" is in the \"Daybreak Forcefield\" state, the Boss Mirage gains a \"Damage Immunity\" effect of the same Type as that \"Daybreak Squadron\" member, and gains the \"Weakness Protected\" effect."
+                  "name": "Biphasic Battlefield",
+                  "desc": "The Boss Mirage will initiate a during combat, selecting one ally character to battle on the sub-field while the remaining characters stay on the prime-field to provide Support. Once the begins, enemy targets on the prime-field take reduced DMG and become immune to Crowd Control debuffs, and the Boss Mirage enters the \"\" state. When the Boss Mirage's turn starts, both \"Ally Popularity\" and \"Enemy Popularity\" reset to their initial states."
                 },
                 {
-                  "name": "Mountainous Poise",
-                  "desc": "The required attack count for \"Daybreak Squadron\" to exit \"Daybreak Forcefield\" increases."
+                  "name": "Popularity Burst",
+                  "desc": "Increases the max \"Ally Popularity\" and \"Enemy Popularity.\""
                 },
                 {
-                  "name": "Indestructible",
-                  "desc": "While \"Daybreak Squadron\" is in the \"Daybreak Forcefield\" state, DMG taken is greatly reduced."
+                  "name": "Basking in Popularity",
+                  "desc": "For each \"Ally Popularity\" or \"Enemy Popularity\" that hasn't hit the Limit, DMG taken by all enemies is reduced."
                 }
               ],
-              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/a/a3/Enemy_Alloy_Mechatron_King_Pom-Pom.png/revision/latest/scale-to-width-down/240?cb=20260725075840"
-            },
-            {
-              "label": "Node 2",
-              "boss": "Guide of Withering and Decay",
-              "types": [
-                "Ice",
-                "Wind",
-                "Quantum",
-                "Imaginary"
-              ],
-              "traits": [
-                {
-                  "name": "Steadfast Safeguard",
-                  "desc": "Boss Mirage takes 50% less DMG. After its Weakness is broken, its action is additionally delayed and the DMG it receives increases by 100%."
-                },
-                {
-                  "name": "Withered Verdure",
-                  "desc": "In this combat, ally units' HP will not drop below 1, and any DMG taken exceeding a certain amount of their current HP will be converted into \"HP Overload.\" Ally units in the \"HP Overload\" state will have their DMG dealt and Weakness Break Efficiency greatly reduced."
-                },
-                {
-                  "name": "Tender the Rigid",
-                  "desc": "\"The Long Arms of Sorrow's\" Max Toughness increases."
-                },
-                {
-                  "name": "Tenacious Resolve",
-                  "desc": "Reduces DMG received by all enemies, but every Weakness Type they have increases DMG received."
-                }
-              ],
-              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/38/Enemy_Pollux%2C_Netherwing_Husk%2C_Ferry_of_Souls.png/revision/latest/scale-to-width-down/240?cb=20260725082705"
-            },
-            {
-              "label": "Node 3",
-              "boss": "Silver Knight of Virtuous Gallantry",
-              "types": [
-                "Physical",
-                "Fire",
-                "Ice",
-                "Imaginary"
-              ],
-              "traits": [
-                {
-                  "name": "Steadfast Safeguard",
-                  "desc": "Boss Mirage takes 60% less DMG. After Weakness is broken, action gets additionally delayed and DMG taken increases by 125%."
-                },
-                {
-                  "name": "Reversal of Fortune",
-                  "desc": "Boss Mirage can switch its own Combat Stance in battle and summon different statues to fight. When characters defeat statues in the \"Soulfreed\" state, DMG dealt by the team in this battle will be increased.\""
-                },
-                {
-                  "name": "Turn Back the Tide",
-                  "desc": "When Boss Mirage uses \"Soulfreed\" in Phase II, it will target all statues."
-                },
-                {
-                  "name": "Stellar Aegis",
-                  "desc": "For every unit on the enemy's side of the field aside from Boss Mirage, all enemies receive less DMG."
-                }
-              ],
-              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/9/9c/Enemy_Argenti.png/revision/latest/scale-to-width-down/240?cb=20260725075922"
+              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/f/f8/Enemy_SparxiConOfficial.png/revision/latest/scale-to-width-down/240?cb=20260725083108"
             }
           ]
         },
@@ -168,72 +168,71 @@
           "parts": [
             {
               "label": "Node 1",
-              "boss": "The Long-Suffering Conductor",
+              "boss": "The Ravaged Unconquerable",
+              "types": [
+                "Fire",
+                "Ice",
+                "Lightning",
+                "Quantum"
+              ],
+              "traits": [
+                {
+                  "name": "Steadfast Safeguard",
+                  "desc": "Boss Mirage takes 50% less DMG. After its Weakness is broken, its action is additionally delayed and increases its DMG taken by 100%."
+                },
+                {
+                  "name": "Ironclad Renitence",
+                  "desc": "Boss Mirage and its summons have \"War Armor\", reducing DMG taken by them. In phase two, \"War Armor\" will be enhanced to \"Centirefined War Armor\", greatly increasing the maximum stack limit, and Boss Mirage will gain additional Toughness Protection."
+                },
+                {
+                  "name": "Taint of the Sublime",
+                  "desc": "In Phase 2, the max stack of Boss Mirage's \"Centirefined War Armor\" will increase."
+                },
+                {
+                  "name": "Protective Formation",
+                  "desc": "For every unit on the enemy's side of the field aside from Boss Mirage, all enemies receive less DMG and deal more DMG."
+                }
+              ],
+              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/1/10/Enemy_Savage_God%2C_Mad_King%2C_Incarnation_of_Strife.png/revision/latest/scale-to-width-down/240?cb=20260725082809"
+            },
+            {
+              "label": "Node 2",
+              "boss": "Unwaning Ageless Immortal",
               "types": [
                 "Physical",
                 "Fire",
-                "Quantum",
-                "Imaginary"
+                "Ice",
+                "Quantum"
               ],
-              "corruption": "Corruption Level 3 (Voracity Corrosion)",
               "traits": [
                 {
                   "name": "Steadfast Safeguard",
                   "desc": "Boss Mirage takes 50% less DMG. After Weakness is Broken, action gets additionally delayed and DMG taken increases by 100%."
                 },
                 {
-                  "name": "Peak Friendship",
-                  "desc": "When \"Daybreak Squadron\" is summoned, it immediately uses \"Daybreak Will\" to enter the \"Daybreak Forcefield\" state. While \"Daybreak Squadron\" is in the \"Daybreak Forcefield\" state, the Boss Mirage gains a \"Damage Immunity\" effect of the same Type as that \"Daybreak Squadron\" member, and gains the \"Weakness Protected\" effect."
+                  "name": "Bountiful Prosperity",
+                  "desc": "When the Boss Mirage's summons are defeated, it deals minor True DMG to this unit and slightly reduces its Toughness. If the defeated target is an Elite Enemy, it instead deals massive True DMG to this unit and massively reduces its Toughness. Then, it immediately summons new summons."
                 },
                 {
-                  "name": "Mountainous Poise",
-                  "desc": "The required attack count for \"Daybreak Squadron\" to exit \"Daybreak Forcefield\" increases."
+                  "name": "Like a Deer With Wings",
+                  "desc": "The initial action value of the summons summoned via \"Heavenbound One And All\" and \"Heavenbound One And All: Enhanced\" is greatly advanced."
                 },
                 {
-                  "name": "Indestructible",
-                  "desc": "While \"Daybreak Squadron\" is in the \"Daybreak Forcefield\" state, DMG taken is greatly reduced."
+                  "name": "Dazzling Halo",
+                  "desc": "While any type of \"\" effect is active, all enemy targets that are not Weakness Broken take reduced DMG and deal increased DMG."
                 }
               ],
-              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/a/a3/Enemy_Alloy_Mechatron_King_Pom-Pom.png/revision/latest/scale-to-width-down/240?cb=20260725075840"
-            },
-            {
-              "label": "Node 2",
-              "boss": "Guide of Withering and Decay",
-              "types": [
-                "Ice",
-                "Wind",
-                "Quantum",
-                "Imaginary"
-              ],
-              "traits": [
-                {
-                  "name": "Steadfast Safeguard",
-                  "desc": "Boss Mirage takes 50% less DMG. After its Weakness is broken, its action is additionally delayed and the DMG it receives increases by 100%."
-                },
-                {
-                  "name": "Withered Verdure",
-                  "desc": "In this combat, ally units' HP will not drop below 1, and any DMG taken exceeding a certain amount of their current HP will be converted into \"HP Overload.\" Ally units in the \"HP Overload\" state will have their DMG dealt and Weakness Break Efficiency greatly reduced."
-                },
-                {
-                  "name": "Tender the Rigid",
-                  "desc": "\"The Long Arms of Sorrow's\" Max Toughness increases."
-                },
-                {
-                  "name": "Tenacious Resolve",
-                  "desc": "Reduces DMG received by all enemies, but every Weakness Type they have increases DMG received."
-                }
-              ],
-              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/3/38/Enemy_Pollux%2C_Netherwing_Husk%2C_Ferry_of_Souls.png/revision/latest/scale-to-width-down/240?cb=20260725082705"
+              "image": "https://static.wikia.nocookie.net/houkai-star-rail/images/a/a8/Enemy_Abundant_Ebon_Deer.png/revision/latest/scale-to-width-down/240?cb=20260725075739"
             }
           ]
         }
       ],
       "source": {
         "name": "Honkai: Star Rail Wiki",
-        "page": "Apocalyptic Shadow/Stages/4.7",
-        "url": "https://honkai-star-rail.fandom.com/wiki/Apocalyptic_Shadow/Stages/4.7"
+        "page": "Apocalyptic Shadow/Stages/4.8",
+        "url": "https://honkai-star-rail.fandom.com/wiki/Apocalyptic_Shadow/Stages/4.8"
       },
-      "updatedAt": "2026-11-16"
+      "updatedAt": "2026-12-29"
     },
     "moc": {
       "periodStart": "2026-12-14T04:00",
