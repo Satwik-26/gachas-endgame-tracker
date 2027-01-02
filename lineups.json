@@ -499,9 +499,9 @@
       "updatedAt": "2026-12-16"
     },
     "it": {
-      "periodStart": "2026-12-01T04:00",
-      "periodEnd": "2027-01-01T04:00",
-      "title": "Season 30",
+      "periodStart": "2027-01-01T04:00",
+      "periodEnd": "2027-02-01T04:00",
+      "title": "Season 31",
       "typesLabel": "Advantage",
       "effects": [
         {
@@ -515,15 +515,15 @@
           "style": "elements",
           "options": [
             {
-              "name": "Pyro",
+              "name": "Electro",
               "desc": ""
             },
             {
-              "name": "Hydro",
+              "name": "Cryo",
               "desc": ""
             },
             {
-              "name": "Geo",
+              "name": "Anemo",
               "desc": ""
             }
           ]
@@ -533,27 +533,27 @@
           "style": "chips",
           "options": [
             {
-              "name": "Arlecchino",
+              "name": "Yae Miko",
               "desc": ""
             },
             {
-              "name": "Bennett",
+              "name": "Beidou",
               "desc": ""
             },
             {
-              "name": "Furina",
+              "name": "Sandrone",
               "desc": ""
             },
             {
-              "name": "Xingqiu",
+              "name": "Charlotte",
               "desc": ""
             },
             {
-              "name": "Navia",
+              "name": "Yumemizuki Mizuki",
               "desc": ""
             },
             {
-              "name": "Illuga",
+              "name": "Jahoda",
               "desc": ""
             }
           ]
@@ -563,19 +563,19 @@
           "style": "chips",
           "options": [
             {
-              "name": "Chasca",
+              "name": "Xilonen",
               "desc": ""
             },
             {
-              "name": "Varesa",
+              "name": "Nicole",
               "desc": ""
             },
             {
-              "name": "Kinich",
+              "name": "Durin",
               "desc": ""
             },
             {
-              "name": "Iansan",
+              "name": "Aino",
               "desc": ""
             }
           ]
@@ -590,51 +590,49 @@
           "parts": [
             {
               "label": "Act 3",
-              "boss": "Experimental Field Generator",
-              "types": [],
+              "boss": "Jadeplume Terrorshroom",
+              "types": [
+                "Electro"
+              ],
               "level": 90,
-              "note": "Pneuma-aligned attacks have an advantage",
-              "image": "https://static.wikia.nocookie.net/gensin-impact/images/a/a9/Prototype_Cal._Breguet_Icon.png/revision/latest/scale-to-width-down/240?cb=20230927021140"
+              "note": "Electro characters have an advantage",
+              "image": "https://static.wikia.nocookie.net/gensin-impact/images/e/e8/Jadeplume_Terrorshroom_Icon.png/revision/latest/scale-to-width-down/240?cb=20220824024707"
             },
             {
               "label": "Act 6",
-              "boss": "Veteran Arithmetic Enhancer Mek",
-              "types": [
-                "Geo"
-              ],
+              "boss": "Chimeric Winged Lion",
+              "types": [],
               "level": 92,
-              "note": "Geo characters have an advantage\nPlunging Attacks have an advantage",
-              "image": "https://static.wikia.nocookie.net/gensin-impact/images/a/a5/Arithmetic_Enhancer_Mek_Icon.png/revision/latest/scale-to-width-down/240?cb=20230816022723"
+              "note": "Stellar Glimmer Reaction Advantage",
+              "image": "https://static.wikia.nocookie.net/gensin-impact/images/f/fa/Chimeric_Winged_Lion_Icon.png/revision/latest?cb=20260810043855"
             },
             {
               "label": "Act 8",
-              "boss": "Radiant Moongecko",
+              "boss": "Wavebinder",
               "types": [
-                "Geo"
+                "Electro"
               ],
               "level": 95,
-              "note": "Geo characters have an advantage\nCharacters who heal have an advantage",
-              "image": "https://static.wikia.nocookie.net/gensin-impact/images/2/20/Radiant_Moongecko_Icon.png/revision/latest/scale-to-width-down/240?cb=20260225052747"
+              "note": "Electro characters have an advantage\nHigh-frequency elemental attacks have an advantage\nStellar Glimmer Reaction Advantage",
+              "image": "https://static.wikia.nocookie.net/gensin-impact/images/3/32/Wavebinder_Icon.png/revision/latest/scale-to-width-down/240?cb=20261104063219"
             },
             {
               "label": "Act 10",
-              "boss": "Gluttonous Yumkasaur Mountain King",
-              "types": [
-                "Pyro"
-              ],
+              "boss": "Perpetual Mechanical Array",
+              "types": [],
               "level": 100,
-              "note": "Pyro characters have an advantage",
-              "image": "https://static.wikia.nocookie.net/gensin-impact/images/c/c2/Kongamato_Icon.png/revision/latest/scale-to-width-down/240?cb=20240828020122"
+              "note": "Focus fire on a single enemy",
+              "image": "https://static.wikia.nocookie.net/gensin-impact/images/b/b3/Perpetual_Mechanical_Array_Icon.png/revision/latest/scale-to-width-down/240?cb=20210721055430"
             }
           ]
         }
       ],
       "source": {
         "name": "Genshin Impact Wiki",
-        "page": "Imaginarium Theater/Seasons/2026-12-01",
-        "url": "https://genshin-impact.fandom.com/wiki/Imaginarium_Theater/Seasons/2026-12-01"
+        "page": "Imaginarium Theater/Seasons/2027-01-01",
+        "url": "https://genshin-impact.fandom.com/wiki/Imaginarium_Theater/Seasons/2027-01-01"
       },
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2027-01-02"
     },
     "so": {
       "periodStart": "2026-12-23T10:00",
